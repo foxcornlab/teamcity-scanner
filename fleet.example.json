@@ -1,0 +1,1 @@
+[{"host":"ci-prod","url":"http://ci-prod.example.com:8111"},{"host":"ci-staging","version":"2026.1.6"},{"host":"ci-local","local_dir":"/opt/TeamCity"}]
